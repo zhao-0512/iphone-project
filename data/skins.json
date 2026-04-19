@@ -1,0 +1,12 @@
+[
+  {
+    "model": "iphone17",
+    "name": "iPhone 17 標準版",
+    "image": "iphone17.jpg"
+  },
+  {
+    "model": "iphone17pro",
+    "name": "iPhone 17 Pro 旗艦版",
+    "image": "iphone17pro.jpg"
+  }
+]
